@@ -163,7 +163,3 @@ mengenalinya. Contohnya `routes/web.php`, `bootstrap/app.php`, `config/*.php`,
 `artisan`, `composer.json`, `package.json`, dan `README.md`. Nama migration yang
 sudah dijalankan juga dipertahankan karena Laravel mencatat nama migration di
 database. Alamat URL dan nama tabel tetap mengikuti struktur aplikasi yang ada.
-
-Untuk panduan demo dan pemetaan bukti ke kode unit, buka
-[`PANDUAN-DEMO-ASSESMEN.md`](PANDUAN-DEMO-ASSESMEN.md). Untuk peta folder dan
-fungsi setiap file, buka [`PETA-PROYEK.md`](PETA-PROYEK.md).
