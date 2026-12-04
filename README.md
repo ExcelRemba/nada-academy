@@ -140,26 +140,3 @@ sebagai bukti asesmen.
    memiliki pendaftaran. Jelaskan perubahan data yang diperiksa tiap tes.
 5. Uji form pada layar sempit dan dengan tombol Tab. Periksa keterbacaan,
    urutan fokus, dan pesan form. Catat hasil aktual pengujian manual.
-
-## Bukti kompetensi
-
-| Kode unit | Bukti di Nada Academy |
-|---|---|
-| J.620100.005.02 | Form di `resources/views/kursus/detail-kursus.blade.php`, katalog kursus, pesan validasi, dan pesan sukses. |
-| J.620100.010.01 | Perintah Artisan, hasil PHPUnit, dan demonstrasi alur dari form hingga data tersimpan. |
-| J.620100.015.01 | Struktur route, pengendali, model, Blade, dan petunjuk menjalankan proyek di README. |
-| J.620100.016.01 | Validasi server dan transaksi penyimpanan pada `app/Http/Controllers/PengendaliPendaftaran.php`. |
-| J.620100.017.02 | Perulangan `@forelse` pada katalog dan percabangan sebelum menghapus kursus di controller admin. |
-| J.620100.019.02 | Penggunaan Blade, Validator, Eloquent, sesi, dan pengalihan halaman. Versi paket tercatat di `composer.lock`. |
-
-## Nama berkas
-
-Berkas khusus Nada Academy menggunakan nama yang mudah dipahami, misalnya
-`PengendaliKursus.php`, `Kursus.php`, `detail-kursus.blade.php`, dan `gaya.css`.
-Folder tampilan juga memakai nama `kursus`, `pengelola`, dan `kerangka`.
-
-Beberapa nama bawaan Laravel sengaja dipertahankan agar aplikasi dan alat bantu
-mengenalinya. Contohnya `routes/web.php`, `bootstrap/app.php`, `config/*.php`,
-`artisan`, `composer.json`, `package.json`, dan `README.md`. Nama migration yang
-sudah dijalankan juga dipertahankan karena Laravel mencatat nama migration di
-database. Alamat URL dan nama tabel tetap mengikuti struktur aplikasi yang ada.
