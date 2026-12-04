@@ -125,18 +125,3 @@ sebagai bukti asesmen.
 | Akun biasa mengubah status | Permintaan ditolak dengan HTTP 403. Status tetap `pending`. |
 | Admin menghapus kursus yang memiliki pendaftaran | Permintaan ditolak. Kursus dan pendaftarannya tetap ada. |
 | Admin menghapus kursus tanpa pendaftaran | Kursus terhapus. |
-
-## Alur demonstrasi ujikom
-
-1. Buka katalog, pilih satu kursus, dan kirim pendaftaran memakai data uji.
-   Tunjukkan pesan sukses pada halaman detail.
-2. Masuk sebagai admin, temukan pendaftaran tersebut, lalu ubah statusnya
-   dari **Menunggu** menjadi **Diterima**. Muat ulang untuk memeriksa hasilnya.
-3. Buka `routes/web.php`, `app/Http/Controllers/PengendaliPendaftaran.php`,
-   dan `resources/views/kursus/detail-kursus.blade.php`. Jelaskan bagaimana form
-   mengirim data, server memvalidasi input, dan transaksi menyimpan peserta
-   serta pendaftarannya.
-4. Tunjukkan hasil tes nama kosong dan tes penolakan hapus kursus yang
-   memiliki pendaftaran. Jelaskan perubahan data yang diperiksa tiap tes.
-5. Uji form pada layar sempit dan dengan tombol Tab. Periksa keterbacaan,
-   urutan fokus, dan pesan form. Catat hasil aktual pengujian manual.
